@@ -16,6 +16,7 @@ I have set up an alias to my current stable version of Redis - `redis-stable` is
 - `redis-cli`
 
 ## Start the Node service
+_Please note: I have a standard Homestead set up, hence the ~/Code root for the app_
 - `cd ~/Homestead`
 - `vagrant ssh`
 - `cd ~/Code/town-crier`
