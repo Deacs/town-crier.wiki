@@ -2,8 +2,11 @@
 - `cd ~/Homestead`
 - `vagrant up`
 
+_Please note: DOMAIN is a placeholder for your local root_
+
 ## Aliases
-I have set up an alias to my current stable version of Redis - `redis-stable` is an alias of `cd /DOMAIN/redis-3.2.8`
+I have set up an alias to my current stable version of Redis - 
+`redis-stable` is an alias of `cd /DOMAIN/redis-3.2.8`
 
 ## Start Redis
 - `redis-stable`
